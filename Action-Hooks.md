@@ -58,10 +58,10 @@ Called at the end of the modules admin page.
 ## cp_core.php
 ### cp_log 
 Parameters:
-$type =>
-$uid => 
-$points => Points awarded
-$data => 
+* $type =>
+* $uid => 
+* $points => Points awarded
+* $data => 
 Called after the points are logged into the database.
 
 ### cp_module_%% Module ID%%_activate
@@ -72,14 +72,22 @@ Called when a module is activated.  %% Module ID%% is the module id.
 ## cp_hooks.php
 ### cp_comment_add
 Parameters:
-$cid => Comment ID
+* $cid => Comment ID
 Called during the comment_post, comment_unapproved_to_approved, comment_trash_to_approved, and comment_spam_to_approved actions.  Called before points are awarded for posting a comment.
 
 ### cp_comment_remove
 Parameters:
-$cdata->comment_ID => Comment ID
+* $cdata->comment_ID => Comment ID
 Called during the comment_approved_to_unapproved, comment_approved_to_trash, and comment_approved_to_spam actions.  Called before points are awarded for a comment that is removed. 
 
 ***
 
-## 
+## cp_logs.php
+### cp_logs_description
+* $result->type => Type of points awarded
+* $result->uid => 
+* $result->points => Points awarded
+* $result->data => 
+Called during the output of the point award logs in each description field of the table.
+
+
