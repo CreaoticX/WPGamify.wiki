@@ -111,3 +111,9 @@ Called by the top users widget before the text of the widget is outputted.
 
 ### cp_topUsersWidget_after
 Called by the top users widget after the text of the widget is outputted.
+
+***
+
+## wpbadgedisplay.php
+### openbadges_shortcode
+Called in the shortcode to display a badge > for other plugins  to add more shortcodes that can optionally be added to the params array 
