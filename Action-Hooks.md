@@ -42,3 +42,12 @@ Called at the bottom of user points manage page.
 
 ***
 
+## cp_admin_modules.php
+### cp_module_%%module name%%_activate
+Called after the module is activated
+
+### cp_module_%%module name%%_deactivate
+Called after the module is deactivated
+
+### cp_admin_modules
+Called at the end of the modules admin page.
