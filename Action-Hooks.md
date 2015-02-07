@@ -94,4 +94,6 @@ Called during the comment_approved_to_unapproved, comment_approved_to_trash, and
 
 Called during the output of the point award logs in each description field of the table.
 
+***
 
+## cp_widgets.php
