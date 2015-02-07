@@ -97,3 +97,17 @@ Called during the output of the point award logs in each description field of th
 ***
 
 ## cp_widgets.php
+### cp_pointsWidget_before
+Called by the points widget to display a user's points before the text of the widget is outputted.
+
+### cp_pointsWidget
+Called by the points widget to display a user's points immediately after the points are outputted.
+
+### cp_pointsWidget_after
+Called by the points widget to display a user's points after the text of the widget is outputted.
+
+### cp_topUsersWidget_before
+Called by the top users widget before the text of the widget is outputted.
+
+### cp_topUsersWidget_after
+Called by the top users widget after the text of the widget is outputted.
