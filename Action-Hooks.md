@@ -1,5 +1,6 @@
 # Action Hooks
 
+Parameters are listed in the order they are provided by the hook.
 
 ***
 
@@ -43,11 +44,25 @@ Called at the bottom of user points manage page.
 ***
 
 ## cp_admin_modules.php
-### cp_module_%%module name%%_activate
-Called after the module is activated
+### cp_module_%% Module Name%%_activate
+Called after the module is activated. %% Module Name%% is the name of the module.
 
-### cp_module_%%module name%%_deactivate
-Called after the module is deactivated
+### cp_module_%% Module Name%%_deactivate
+Called after the module is deactivated. %% Module Name%% is the name of the module.
 
 ### cp_admin_modules
 Called at the end of the modules admin page.
+
+***
+
+## cp_core.php
+### cp_log 
+Parameters:
+$type =>
+$uid => 
+$points => Points awarded
+$data => 
+Called after the points are logged into the database.
+
+### cp_module_%% Module ID%%_activate
+Called when a module is activated.  %% Module ID%% is the module id.
