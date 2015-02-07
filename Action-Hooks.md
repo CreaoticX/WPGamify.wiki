@@ -27,3 +27,18 @@ Called while admin form is loading at the end of the Points Settings
 
 ### cp_admin_config
 Called while admin form is loading at the end of the form.
+
+***
+
+## cp_admin_logs.php
+### cp_admin_logs
+Called after the points log is out pointed.
+
+***
+
+## cp_admin_manage.php
+### cp_admin_manage
+Called at the bottom of user points manage page.
+
+***
+
